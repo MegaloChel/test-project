@@ -1,0 +1,59 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пример страницы</title>
+    <link rel="stylesheet" href="I/styles.css">
+<script>
+        const sounds = [
+            'I/sound1.mp3',
+            'I/sound2.mp3',
+            'I/sound3.mp3'
+        ];
+
+        let currentAudio = null;
+
+        function playRandomSound() {
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+            const randomIndex = Math.floor(Math.random() * sounds.length);
+            currentAudio = new Audio(sounds[randomIndex]); 
+            currentAudio.play();
+        }
+
+        function animateLayer(layer) {
+            layer.classList.add('shrink');
+            setTimeout(() => {
+                layer.classList.remove('shrink');
+            }, 200); 
+        }
+
+        window.onload = function() {
+            const layer2 = document.querySelector('.Sloy2');
+            layer2.addEventListener('click', () => {
+                playRandomSound();
+                animateLayer(layer2);
+            });
+        };
+    </script>
+</head>
+<body>
+    <div class="montash">
+        <div class="Sloy5" onclick="window.location.href='https://www.cdprojektred.com/en';"></div>
+        <div class="pryam2"></div>
+        <div class="Pramoug1"></div>
+        <div class="Sloy2"></div>
+        <div class="Sloy1" onclick="window.location.href='https://www.cyberpunk.net/ru/ru/';"></div>
+        <div class="Sloy3"></div>
+        <div class="Osite" onclick="window.location.href='Osite.html';">О сайте</div>
+        <div class="DopMat" onclick="window.location.href='kupit.html';">Купить </div>
+        <div class="Svaz" onclick="window.location.href='Svyaz.html';">Связаное</div>
+        <div class="lor" onclick="window.location.href='lore.html';">Лор</div>
+        <div class="haracter" onclick="window.location.href='Opisaniye.html';">Описание</div>
+        <div class="Zaliv1"></div>
+<div class="Zaliv2"></div>
+    </div>
+</body>
+</html>

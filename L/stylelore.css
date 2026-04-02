@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  overflow-x: hidden;
+  background-color: transparent;
+  font-family: Arial, sans-serif;
+  background-image: url("background.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.silver, .V, .CD, .lore {
+  position: fixed;
+  z-index: 35;
+  background-repeat: no-repeat;
+}
+
+.silver {
+  background-image: url("silver.png");
+  left: 1px;
+  top: 153px;
+  width: 827px;
+  height: 1120px;
+}
+
+.V {
+  background-image: url("V.png");
+  left: 1223px;
+  top: 123px;
+  width: 886px;
+  height: 964px;
+}
+
+.CD {
+  background-image: url("CD.png");
+  left: 26px;
+  top: 2px;
+  width: 342px;
+  height: 146px;
+  z-index: 34;
+  cursor: pointer;
+}
+
+.lore {
+  background-image: url("lore.png");
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 28;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+}
+
+.Plata {
+  border-radius: 36px;
+  background-color: rgb(15, 15, 15);
+  opacity: 0.831;
+  position: relative; 
+  left: 536px;
+  top: 124px;
+  width: 866px;
+  min-height: 100vh;
+  padding: 20px;
+  z-index: 32;
+  overflow: auto;
+}
+
+.Z, .Sloy3 {
+  position: fixed;
+  z-index: 20;
+}
+
+.Z {
+  background-image: url("Z.png");
+  left: -10px;
+  top: 0;
+  width: 3940px;
+  height: 1080px;
+}
+
+.Sloy3 {
+  background-image: url("Sloy3.png");
+  left: -2026px;
+  top: -1197px;
+  width: 3953px;
+  height: 2284px;
+}
+
+.Plata p {
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.Nazad {
+  background-image: url("Nazad.png");
+  position: fixed;
+  left: 850px;
+  top: 800px;
+  width: 222px;
+  height: 67px;
+  z-index: 36;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.Nazad:hover {
+  transform: scale(1.1);
+}
+
+.CD:hover {
+  transform: scale(1.05);
+}

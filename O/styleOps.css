@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.container {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+}
+
+.Montage2 {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 17;
+}
+
+.silver {
+  background-image: url("silver.png");
+  position: absolute;
+  left: 1px;
+  top: 153px;
+  width: 827px;
+  height: 1120px;
+  z-index: 35;
+  background-repeat: no-repeat;
+}
+
+
+.CD {
+  background-image: url("CD.png");
+  position: fixed;
+  left: 26px;
+  top: 2px;
+  width: 342px;
+  height: 146px;
+  z-index: 34;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.V {
+  background-image: url("V.png");
+  position: fixed;
+  left: 1223px;
+  top: 123px;
+  width: 886px;
+  height: 964px;
+  z-index: 33;
+  background-repeat: no-repeat;
+}
+
+.Plata {
+  border-radius: 36px;
+  background-color: rgb(15, 15, 15);
+  opacity: 0.831;
+  position: fixed;
+  left: 536px;
+  top: 124px;
+  width: 866px;
+  height: calc(100vh - 160px);
+  z-index: 32;
+}
+
+.lore {
+  background-image: url("lore.png");
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 28;
+  background-repeat: no-repeat;
+}
+
+.Z {
+  background-image: url("Z.png");
+  position: fixed;
+  left: -10px; 
+  top: 0;
+  width: 3940px;
+  height: 1080px;
+  z-index: 20;
+}
+
+.Sloy3 {
+  background-image: url("Sloy3.png");
+  position: fixed;
+  left: -2026px;
+  top: -1197px;
+  width: 3953px;
+  height: 2284px;
+  z-index: 19;
+}
+.lore-text {
+  position: absolute;
+  top: 50%;
+  left: 50%; 
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 24px;
+  text-align: center;
+  z-index: 36;
+}
+.Nazad {
+  background-image: url("Nazad.png");
+  position: absolute;
+  left: 850px;
+  top: 800px;
+  width: 222px;
+  height: 67px;
+  z-index: 36;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+.Nazad:hover {
+  transform: scale(1.1);
+}
+.CD:hover {
+  transform: scale(1.05);}

@@ -1,0 +1,79 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с элементами</title>
+    <link rel="stylesheet" href="OS/styleOS.css">
+
+</head>
+<body>
+
+    <div class="Montage2"></div>
+    <div class="Nazad" onclick="window.location.href='index.html';">
+    </div>
+    <div class="silver"></div>
+    <div class="CD" onclick="window.location.href='https://www.cdprojektred.com/en';"></div>
+    <div class="V"></div>
+    <div class="Plata">
+        <div class="text-container">
+            <
+          <p class="cyberpunk-text">
+            Добро пожаловать в мир Cyberpunk 2077 — будущее, где технологии сливаются с человеческой природой, а мегакорпорации управляют жизнью в мегаполисах. Здесь, в Найт-Сити, каждый может стать кем угодно, но с каждой новой победой приходится платить высокую цену. Погрузитесь в этот мир, полный опасностей, предательства и высоких ставок, где каждое ваше решение может изменить ход истории.
+          </p>
+          <br>
+          <p class="cyberpunk-text">
+            Работа над сайтом затянулась сильнее чем я этого мог ожидать. По большей части это связано с отсутствие по началу конкретных идей и не хватка навыков для реализаии всех своих желаний.
+          </p>
+          <br>
+          <p class="cyberpunk-text">
+            Главное что сайт готов, не смотря на всякие неприятные нюансы и криво собраный каркас. Но сайт полон интерактивных функций, которые могут слегка позабавить!
+          </p>
+        </div>
+      </div>
+    <div class="lore"></div>
+    <audio id="audio" src="OS/audio-file.mp3" preload="auto"></audio>
+    <div class="Sloy3"></div>
+    <div class="Z"></div>
+    <script>
+    let silverClicks = 0;
+        let vClicks = 0;
+        const silver = document.querySelector('.silver');
+        const v = document.querySelector('.V');
+        const audio = document.getElementById('audio');
+        
+        silver.addEventListener('click', () => {
+          silverClicks++;
+          if (silverClicks >= 10) {
+            audio.play();
+            silverClicks = 0;
+          }
+        });
+        v.addEventListener('click', () => {
+          vClicks++;
+          if (vClicks >= 10) {
+            window.location.href = 'gif.html'; 
+            vClicks = 0;
+          }
+        });
+        
+    </script>
+    <script>
+        function handleClick(event) {
+          const element = event.target;
+      
+          element.classList.add('clicked');
+          
+          setTimeout(() => {
+            element.classList.remove('clicked');
+            element.classList.add('reversed');
+          }, 300);
+          setTimeout(() => {
+            element.classList.remove('reversed');
+          }, 600);
+        }
+      
+        document.querySelector('.silver').addEventListener('click', handleClick);
+        document.querySelector('.V').addEventListener('click', handleClick);
+      </script>
+</body>
+</html>
